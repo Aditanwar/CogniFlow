@@ -1,0 +1,15 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+langchain==0.2.5
+langchain-community==0.2.5
+langchain-openai==0.1.9
+redis==5.0.6
+numexpr==2.9.0
+pypdf==4.2.0
+python-multipart==0.0.9
+sse-starlette==2.1.0
+httpx==0.27.0
+tavily-python==0.3.3
+pytest==8.2.2
