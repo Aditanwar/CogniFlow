@@ -442,7 +442,7 @@ export default function Home() {
                   ];
                 });
 
-                // Trigger portfolio confetti burst!
+                // Trigger visual completion feedback!
                 confetti({
                   particleCount: 100,
                   spread: 70,
